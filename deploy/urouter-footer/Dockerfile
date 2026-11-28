@@ -1,5 +1,5 @@
 # Footer assets only. The root Dockerfile remains the normal full build.
-FROM isp64ffxlckoakugptpl3bm6:6594f2a37d53a139089ccc6c645794b36c95eba2
+FROM isp64ffxlckoakugptpl3bm6:8fc72ac66d9246792c90d30ae78b39c816db4bd6
 USER root
 COPY frontend/src/resources/urouter-footer.js /app/public/resources/urouter-footer.js
 COPY frontend/src/resources/urouter/ /app/public/resources/urouter/
